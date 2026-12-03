@@ -52,12 +52,22 @@
     .game-item { background: #f1f8f4; padding: 14px; border-radius: 8px; border-left: 3px solid #00e676; }
     .game-item strong { color: #0a2f0a; }
     @media (max-width: 600px) { header h1 { font-size: 1.4rem; } .code-box { font-size: 1.4rem; } }
+      .plat-header-logo {
+      height: 64px;
+      width: auto;
+      max-width: 90%;
+      object-fit: contain;
+      margin: 0 auto 14px;
+      display: block;
+    }
+    @media (max-width: 600px) { .plat-header-logo { height: 48px; } }
   </style>
 </head>
 <body>
 
 <header>
   <div class="container">
+    <img src="logo-92r.png" alt="92R Official Logo" class="plat-header-logo">
     <h1>92R Official</h1>
     <p>Color Prediction, WinGo, Aviator & Cricket | Pakistan 2026</p>
     <div class="badge">Official 92Team Platform</div>

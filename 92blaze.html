@@ -41,11 +41,21 @@
     .game-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 15px; }
     .game-item { background: #e0f7fa; padding: 14px; border-radius: 8px; border-left: 3px solid #00bcd4; }
     @media (max-width: 600px) { header h1 { font-size: 1.4rem; } .code-box { font-size: 1.4rem; } }
+      .plat-header-logo {
+      height: 64px;
+      width: auto;
+      max-width: 90%;
+      object-fit: contain;
+      margin: 0 auto 14px;
+      display: block;
+    }
+    @media (max-width: 600px) { .plat-header-logo { height: 48px; } }
   </style>
 </head>
 <body>
 <header>
   <div class="container">
+    <img src="logo-92blaze.png" alt="92BLAZE Official Logo" class="plat-header-logo">
     <h1>92Blaze Official</h1>
     <p>Fast Registration & Rewards | Pakistan 2026</p>
     <div class="badge">Official 92Team Platform</div>

@@ -52,6 +52,12 @@
       backdrop-filter: blur(12px);
     }
     .header-inner { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .logo-wrap {
+      display: flex; align-items: center; gap: 10px;
+    }
+    .logo-wrap img {
+      height: 42px; width: auto; display: block;
+    }
     .logo-text {
       font-size: 1.55rem; font-weight: 800;
       background: linear-gradient(90deg, var(--green), var(--gold), var(--purple));
@@ -111,7 +117,15 @@
       transition: transform 0.2s, border-color 0.2s;
     }
     .plat-card:hover { transform: translateY(-4px); border-color: var(--green); }
-    .plat-card h3 { font-size: 1.25rem; margin: 12px 0 8px; }
+    .plat-logo {
+      height: 52px;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+      margin: 0 auto 10px;
+      display: block;
+    }
+    .plat-card h3 { font-size: 1.25rem; margin: 6px 0 8px; }
     .plat-bonus { color: var(--green); font-weight: 600; font-size: 0.95rem; margin-bottom: 8px; }
     .plat-desc { color: var(--muted); font-size: 0.9rem; margin-bottom: 14px; min-height: 40px; }
     .code-box {
@@ -162,6 +176,9 @@
     @media (max-width: 600px) {
       .hero h1 { font-size: 1.8rem; }
       .nav-item { padding: 7px 10px; font-size: 0.82rem; }
+      .logo-wrap img { height: 34px; }
+      .plat-logo { height: 42px; }
+      .header-inner { flex-wrap: wrap; justify-content: center; }
     }
   </style>
 </head>
@@ -186,7 +203,11 @@
   <!-- Header -->
   <header>
     <div class="container header-inner">
-      <div class="logo-text">92TEAM.COM</div>
+      <div class="logo-wrap">
+        <a href="index.html">
+          <img src="logo-92team.png" alt="92Team Official Logo" class="site-logo">
+        </a>
+      </div>
       <div class="header-btns">
         <a href="https://t.me/TEACHERCLARA92" class="btn-g" target="_blank" rel="noopener">Official Channel</a>
         <a href="#" class="btn-p">Prediction Channel</a>
@@ -218,6 +239,7 @@
 
         <!-- 92NOVA -->
         <div class="plat-card">
+          <img src="logo-92nova.png" alt="92NOVA Logo" class="plat-logo">
           <h3>92NOVA</h3>
           <div class="plat-bonus">100% up to 2,500</div>
           <p class="plat-desc">New generation 92Team platform.</p>
@@ -227,6 +249,7 @@
 
         <!-- 92R -->
         <div class="plat-card">
+          <img src="logo-92r.png" alt="92R Logo" class="plat-logo">
           <h3>92R</h3>
           <div class="plat-bonus">100% up to 7,500</div>
           <p class="plat-desc">Color Prediction, WinGo, Aviator, Cricket. Fast JazzCash & EasyPaisa.</p>
@@ -236,6 +259,7 @@
 
         <!-- 92STRIKE -->
         <div class="plat-card">
+          <img src="logo-92strike.png" alt="92STRIKE Logo" class="plat-logo">
           <h3>92STRIKE</h3>
           <div class="plat-bonus">100% up to 3,000</div>
           <p class="plat-desc">Slots, Casino & Color Prediction. Real money gaming app.</p>
@@ -245,6 +269,7 @@
 
         <!-- 92BLAZE -->
         <div class="plat-card">
+          <img src="logo-92blaze.png" alt="92BLAZE Logo" class="plat-logo">
           <h3>92BLAZE</h3>
           <div class="plat-bonus">100% up to 3,000</div>
           <p class="plat-desc">Official 92Blaze platform with fast registration & rewards.</p>
@@ -254,6 +279,7 @@
 
         <!-- 92DADU -->
         <div class="plat-card">
+          <img src="logo-92dadu.png" alt="92DADU Logo" class="plat-logo">
           <h3>92DADU</h3>
           <div class="plat-bonus">100% up to 3,000</div>
           <p class="plat-desc">Popular color prediction & lottery platform.</p>
@@ -263,6 +289,7 @@
 
         <!-- 92GO -->
         <div class="plat-card">
+          <img src="logo-92go.png" alt="92GO Logo" class="plat-logo">
           <h3>92GO</h3>
           <div class="plat-bonus">Sign up bonus 3,000</div>
           <p class="plat-desc">Mobile-first gaming & instant rewards platform.</p>
@@ -272,6 +299,7 @@
 
         <!-- 92COCO -->
         <div class="plat-card">
+          <img src="logo-92coco.png" alt="92COCO Logo" class="plat-logo">
           <h3>92COCO</h3>
           <div class="plat-bonus">100% up to 3,000</div>
           <p class="plat-desc">Exciting games with high welcome bonus.</p>
@@ -281,6 +309,7 @@
 
         <!-- 92GLORY -->
         <div class="plat-card">
+          <img src="logo-92glory.png" alt="92GLORY Logo" class="plat-logo">
           <h3>92GLORY</h3>
           <div class="plat-bonus">100% up to 4,000</div>
           <p class="plat-desc">Trusted platform with multiple game categories.</p>
@@ -290,6 +319,7 @@
 
         <!-- 92STAR -->
         <div class="plat-card">
+          <img src="logo-92star.png" alt="92STAR Logo" class="plat-logo">
           <h3>92STAR</h3>
           <div class="plat-bonus">100% up to 3,500</div>
           <p class="plat-desc">Star platform for color prediction & more.</p>
