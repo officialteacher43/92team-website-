@@ -6,69 +6,114 @@
   <title>92Nova Official | New Generation 92Team Platform Pakistan 2026</title>
   <meta name="description" content="92Nova – New generation 92Team platform. Fast JazzCash EasyPaisa. Register now with official invite code 23NFSPN. Support by Official Teacher.">
   <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://officialteacher43.github.io/92team-website-/92nova.html">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #222; background: #f8f9fa; }
     .container { max-width: 900px; margin: 0 auto; padding: 20px; }
-    header { background: linear-gradient(135deg, #2a0a3d, #1a1a4d); color: white; padding: 40px 20px; text-align: center; }
-    header h1 { font-size: 1.8rem; margin-bottom: 10px; }
-    header p { opacity: 0.9; font-size: 1.05rem; }
-    .badge { display: inline-block; background: #ff69b4; color: white; padding: 6px 14px; border-radius: 20px; font-size: 0.9rem; margin-top: 12px; font-weight: 600; }
-    .card { background: white; border-radius: 12px; padding: 25px; margin: 20px 0; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
-    h2 { color: #ff69b4; margin-bottom: 15px; font-size: 1.4rem; border-left: 4px solid #ff69b4; padding-left: 12px; }
+    header {
+      background: linear-gradient(135deg, #2a0a3d, #1a1a4d);
+      color: white;
+      padding: 48px 20px 40px;
+      text-align: center;
+    }
+    .plat-header-logo {
+      height: 72px;
+      width: auto;
+      max-width: 92%;
+      object-fit: contain;
+      margin: 0 auto 18px;
+      display: block;
+      filter: drop-shadow(0 4px 12px rgba(255,105,180,0.35));
+    }
+    header h1 { font-size: 1.85rem; margin-bottom: 10px; }
+    header p { opacity: 0.92; font-size: 1.05rem; margin-bottom: 4px; }
+    .badge {
+      display: inline-block;
+      background: #ff69b4;
+      color: white;
+      padding: 7px 16px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      margin-top: 14px;
+      font-weight: 600;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 25px;
+      margin: 20px 0;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    }
+    h2 {
+      color: #ff69b4;
+      margin-bottom: 15px;
+      font-size: 1.4rem;
+      border-left: 4px solid #ff69b4;
+      padding-left: 12px;
+    }
     h3 { color: #16213e; margin: 18px 0 8px; }
     table { width: 100%; border-collapse: collapse; margin: 15px 0; }
     th, td { padding: 12px; text-align: left; border-bottom: 1px solid #eee; }
     th { background: #f1f3f5; }
-    .code-box { background: #2a0a3d; color: #ffcc00; font-size: 1.5rem; font-weight: bold; text-align: center; padding: 22px; border-radius: 10px; margin: 15px 0; }
-    .steps { counter-reset: step; list-style: none; margin: 12px 0; padding-left: 0; }
-    .steps li { margin: 14px 0; padding-left: 45px; position: relative; }
-    .steps li::before { counter-increment: step; content: counter(step); position: absolute; left: 0; top: 0; background: #ff69b4; color: white; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.9rem; font-weight: bold; }
+    .code-box {
+      background: #2a0a3d;
+      color: #ffcc00;
+      font-size: 1.5rem;
+      font-weight: bold;
+      text-align: center;
+      padding: 22px;
+      border-radius: 10px;
+      margin: 15px 0;
+      letter-spacing: 2px;
+    }
     .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 15px; }
     .feature { background: #f8f9fa; padding: 18px; border-radius: 10px; }
     .feature strong { display: block; margin-bottom: 6px; color: #c2185b; }
-    .cta { display: block; text-align: center; background: #999; color: white; padding: 16px 30px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 1.1rem; margin: 25px 0; pointer-events: none; }
     .back { display: inline-block; margin: 20px 0; color: #ff69b4; text-decoration: none; font-weight: 500; }
     footer { text-align: center; padding: 30px; color: #666; font-size: 0.9rem; }
-    .header-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
-    .btn-register, .btn-download {
-      display: inline-block; padding: 12px 24px; border-radius: 25px; font-size: 0.95rem; font-weight: 600;
-      text-decoration: none; color: white; background: #666; opacity: 0.7; pointer-events: none;
+    .reg-btn {
+      display: inline-block;
+      background: #ff69b4;
+      color: white;
+      padding: 14px 32px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-decoration: none;
+      margin-top: 18px;
+      box-shadow: 0 4px 16px rgba(255,105,180,0.4);
     }
-    .coming { background: #ff69b4; color: white; padding: 8px 20px; border-radius: 20px; display: inline-block; margin-top: 10px; font-weight: 600; }
-    @media (max-width: 600px) { header h1 { font-size: 1.4rem; } }
-      .plat-header-logo {
-      height: 64px;
-      width: auto;
-      max-width: 90%;
-      object-fit: contain;
-      margin: 0 auto 14px;
-      display: block;
+    .reg-btn:hover { opacity: 0.92; }
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.45rem; }
+      .plat-header-logo { height: 52px; }
+      .code-box { font-size: 1.25rem; }
     }
-    @media (max-width: 600px) { .plat-header-logo { height: 48px; } }
   </style>
 </head>
 <body>
+
 <header>
   <div class="container">
     <img src="logo-92nova.png" alt="92NOVA Official Logo" class="plat-header-logo">
     <h1>92Nova Official</h1>
     <p>New Generation 92Team Platform | Pakistan 2026</p>
-    <div class="badge">Live Now</div>
-    <div style="margin-top:20px;">
-      <a href="https://92nova99.com/register?inviteCode=23NFSPN&from=web" target="_blank" rel="noopener" 
-         style="display:inline-block;background:#ff69b4;color:white;padding:14px 32px;border-radius:8px;font-weight:700;font-size:1.1rem;text-decoration:none;">
-         Register Now →
-      </a>
+    <div class="badge">Official 92Team Platform</div>
+    <div>
+      <a href="https://92nova99.com/register?inviteCode=23NFSPN&from=web" class="reg-btn" target="_blank" rel="noopener">Register Now →</a>
     </div>
   </div>
 </header>
+
 <div class="container">
   <a href="index.html" class="back">← Back to All Platforms</a>
+
   <div class="card">
     <h2>What is 92Nova?</h2>
     <p>92Nova is the new generation platform under the 92Team brand. It offers modern features with fast JazzCash and EasyPaisa support. Register now using the official invite code.</p>
   </div>
+
   <div class="card">
     <h2>Quick Information</h2>
     <table>
@@ -80,36 +125,37 @@
       <tr><th>Support</th><td>Official Teacher (24/7)</td></tr>
     </table>
   </div>
+
   <div class="card">
     <h2>Invitation Code</h2>
     <div class="code-box">23NFSPN</div>
     <p style="text-align:center;color:#555;">Use this official invitation code when registering.</p>
   </div>
+
   <div class="card">
     <h2>What to Expect</h2>
     <div class="features">
       <div class="feature"><strong>Modern Design</strong>Clean and new generation interface.</div>
-      <div class="feature"><strong>Local Payments</strong>JazzCash & EasyPaisa support planned.</div>
+      <div class="feature"><strong>Local Payments</strong>JazzCash &amp; EasyPaisa support.</div>
       <div class="feature"><strong>Fast Withdrawals</strong>Quick cash-out experience.</div>
       <div class="feature"><strong>Official Support</strong>Full support by Official Teacher.</div>
     </div>
   </div>
-  <div class="card">
-    <h2>Stay Updated</h2>
-    <p>92Nova is now live. Use the invitation code above to register and start playing.</p>
-  </div>
+
   <div class="card">
     <h2>FAQ</h2>
-    <h3>When will 92Nova launch?</h3>
-    <p>92Nova is already live. You can register right now.</p>
+    <h3>Is 92Nova live?</h3>
+    <p>Yes. 92Nova is live. You can register right now with the official code.</p>
     <h3>What is the invitation code?</h3>
     <p>The official invitation code is <strong>23NFSPN</strong>.</p>
   </div>
+
   <p style="text-align:center;margin:20px 0;">
     <a href="https://t.me/TEACHERCLARA92" target="_blank" rel="noopener" style="color:#ff69b4;font-weight:700;">92Team Official Teacher Support</a>
   </p>
   <a href="index.html" class="back">← Back to All Platforms</a>
 </div>
+
 <footer><p>© 2026 92Team • Official Platforms</p></footer>
 </body>
 </html>
